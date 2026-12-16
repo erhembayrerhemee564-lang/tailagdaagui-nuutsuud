@@ -10,7 +10,7 @@
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function img(name, w) {
-    return '/img/' + name + '.jpg';
+    return './' + name + '.jpg';
   }
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (ch) {
