@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="mn" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ТАЙЛАГДААГҮЙ СОНИРХОЛТОЙ НУУЦУУД</title>
+  <meta name="description" content="Дэлхий болон Монголын тайлагдаагүй 300 сонирхолтой нууц: баримт, шинжлэх ухааны таамаглал, домгийг ялгаж тайлбарласан сургуулийн төсөл." />
+  <meta name="theme-color" content="#0b0812" />
+  <meta property="og:title" content="ТАЙЛАГДААГҮЙ СОНИРХОЛТОЙ НУУЦУУД" />
+  <meta property="og:description" content="300 нууц, 20 дэлгэрэнгүй тайлбар — баримтыг домгоос ялгая." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/.netlify/images?url=/img/hero.jpg&w=1200&fm=jpg" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script>
+    // Сэдвийг хуудас зурагдахаас өмнө тохируулж, анивчихаас сэргийлнэ
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Үндсэн агуулга руу шилжих</a>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="fog" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Нүүр хуудас">
+        <img class="brand-mark" src="/img/logo.png" width="1672" height="941" alt="" />
+        <span class="brand-text">Тайлагдаагүй нууцууд</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Цэс нээх</span>
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Үндсэн цэс">
+        <ul>
+          <li><a href="#featured">Дэлгэрэнгүй 20</a></li>
+          <li><a href="#explore">Бүх 300 нууц</a></li>
+          <li><a href="#legend">Баримт ба домог</a></li>
+          <li><a href="#method">Арга зүй</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Цайвар горим руу шилжих">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1.5 12h3M19.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="/img/hero.jpg" srcset="/img/hero.jpg 800w, /img/hero.jpg 1600w" sizes="100vw" alt="" fetchpriority="high" />
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow">Сургуулийн судалгааны төсөл</p>
+        <h1 id="hero-title" class="hero-title">
+          <span>Тайлагдаагүй</span>
+          <span>сонирхолтой</span>
+          <span class="glow">нууцууд</span>
+        </h1>
+        <p class="hero-lead">Эртний чулуун байгууламжаас сансрын учир битүүлэг дохио, Чингис хааны булшнаас тайлагдаагүй бичиг хүртэл — дэлхий болон Монголын <strong>300 нууц</strong>. Бид <em>баримтыг</em> <em>домгоос</em> ялгаж, юу нь батлагдсан, юу нь таамаг вэ гэдгийг шударгаар харуулахыг зорилоо.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#explore">Нууцуудыг судлах</a>
+          <a class="btn btn-ghost" href="#featured">Дэлгэрэнгүй 20 тайлбар</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>Нууц</dt><dd>300</dd></div>
+          <div><dt>Дэлгэрэнгүй</dt><dd>20</dd></div>
+          <div><dt>Сэдэв</dt><dd>8</dd></div>
+        </dl>
+      </div>
+      <p class="img-note hero-note">Арын зураг: хиймэл оюунаар бүтээсэн уран сайхны чимэглэл — бодит гэрэл зураг, нотолгоо биш.</p>
+    </section>
+
+    <section class="section" id="legend" aria-labelledby="legend-title">
+      <div class="container">
+        <h2 id="legend-title" class="section-title">Баримт ба домгийг ялгах нь</h2>
+        <p class="section-lead">Нууц бүр дээр дараах дөрвөн тэмдгийн аль нэг байна. Энэ нь тухайн сэдвийн <strong>нотолгооны түвшинг</strong> харуулна — “тайлагдаагүй” гэдэг нь “ер бусын” гэсэн үг биш.</p>
+        <ul class="legend-grid" id="legend-grid"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="featured" aria-labelledby="featured-title">
+      <div class="container">
+        <h2 id="featured-title" class="section-title">Дэлгэрэнгүй 20 нууц</h2>
+        <p class="section-lead">Эдгээр нууц бүрт <strong>баримт</strong>, <strong>шинжлэх ухааны таамаглал</strong>, <strong>домог ба батлагдаагүй яриа</strong>, <strong>хариугүй асуултыг</strong> тусад нь бичсэн.</p>
+        <ul class="featured-grid" id="featured-grid"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="explore" aria-labelledby="explore-title">
+      <div class="container">
+        <h2 id="explore-title" class="section-title">Бүх 300 нууц</h2>
+        <form class="controls" role="search" aria-label="Нууц хайх ба шүүх" onsubmit="return false">
+          <div class="search-wrap">
+            <label for="search" class="sr-only">Нууц хайх</label>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="search" type="search" placeholder="Хайх: жишээ нь “Монгол”, “сансар”, “1908”…" autocomplete="off" />
+          </div>
+          <div class="filter-row">
+            <fieldset class="chips" id="cat-chips">
+              <legend class="filter-label">Сэдэв</legend>
+            </fieldset>
+            <fieldset class="chips" id="status-chips">
+              <legend class="filter-label">Нотолгооны түвшин</legend>
+            </fieldset>
+          </div>
+          <div class="result-bar">
+            <p id="result-count" aria-live="polite"></p>
+            <button type="button" class="btn-link" id="reset-filters">Шүүлтүүрийг арилгах</button>
+          </div>
+        </form>
+        <ol class="mystery-grid" id="mystery-grid"></ol>
+        <p class="empty" id="empty" hidden>Тохирох нууц олдсонгүй. Өөр үгээр хайгаад үзээрэй.</p>
+      </div>
+    </section>
+
+    <section class="section" id="method" aria-labelledby="method-title">
+      <div class="container method">
+        <h2 id="method-title" class="section-title">Арга зүй ба анхааруулга</h2>
+        <div class="method-grid">
+          <article class="panel">
+            <h3>Бид юуг баримт гэж үзсэн бэ?</h3>
+            <p>Музей, их сургууль, шинжлэх ухааны сэтгүүл, албан ёсны мөрдөн байцаалт зэрэг найдвартай эх сурвалжид бичигдсэн, олон судлаач хүлээн зөвшөөрсөн мэдээллийг “баримт” гэж тэмдэглэсэн. Он, тоо баримт нь ойролцоо байж болно.</p>
+          </article>
+          <article class="panel">
+            <h3>Домог, таамаглалыг хэрхэн ялгасан бэ?</h3>
+            <p>Аман яриа, кино, хуйвалдааны онол, нотолгоогүй мэдэгдлийг тусад нь “домог / батлагдаагүй” гэж бичсэн. Энэ нь тэдгээрийг шоолж буй хэрэг биш — харин уншигч өөрөө шүүн бодох боломж олгох зорилготой.</p>
+          </article>
+          <article class="panel">
+            <h3>Зургийн тухай</h3>
+            <p>Энэ сайтын бүх зураг <strong>хиймэл оюунаар бүтээсэн уран сайхны чимэглэл</strong> бөгөөд сэдвийн уур амьсгалыг илэрхийлэх зорилготой. Тэдгээр нь бодит гэрэл зураг, олдвор, нотолгоо <strong>биш</strong>. Бусдын зохиогчийн эрхтэй зургийг зөвшөөрөлгүй ашиглахгүйн тулд ингэж сонгосон.</p>
+          </article>
+          <article class="panel">
+            <h3>Өөрөө шалгаарай</h3>
+            <p>Шинжлэх ухаан байнга шинэчлэгддэг. Сургуулийн ажилдаа ашиглахдаа нэвтэрхий толь, музейн албан ёсны сайт, шинжлэх ухааны нийтлэлээс давхар шалгаж, эх сурвалжаа дурдахыг зөвлөж байна.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>ТАЙЛАГДААГҮЙ СОНИРХОЛТОЙ НУУЦУУД</strong> — сургуулийн төсөл.</p>
+      <p>Агуулга нь боловсролын зорилготой. Зураг: хиймэл оюунаар бүтээсэн чимэглэл.</p>
+      <p><a href="#top">Дээш буцах ↑</a></p>
+    </div>
+  </footer>
+
+  <dialog id="detail" class="detail" aria-labelledby="detail-title">
+    <div class="detail-inner">
+      <button class="detail-close" type="button" id="detail-close" aria-label="Хаах">×</button>
+      <figure class="detail-figure">
+        <img id="detail-img" alt="" />
+        <figcaption>Уран сайхны чимэглэл (хиймэл оюун) — бодит гэрэл зураг биш</figcaption>
+      </figure>
+      <div class="detail-body" id="detail-body"></div>
+    </div>
+  </dialog>
+
+  <script src="/js/data.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
